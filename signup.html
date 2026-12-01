@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login / Register - DreamDestinations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="auth-page-body">
+    <div id="toast-container" class="toast-container"></div>
+    <div class="auth-card-container">
+        <div class="auth-header">
+            <a href="index.html" class="brand-logo" style="justify-content: center; margin-bottom: 15px;">
+                <span class="logo-icon">✈️</span>
+                <span class="logo-text">Dream<span>Destinations</span></span>
+            </a>
+            <h2>Create Account</h2>
+            <p>Join DreamDestinations to start your journey.</p>
+        </div>
+        <div class="auth-tabs">
+            <a href="login.html" class="auth-tab-btn">Login</a>
+            <a href="signup.html" class="auth-tab-btn active">Register</a>
+        </div>
+
+        <!-- Register Form -->
+        <form id="register-form" action="login.html" class="auth-form active">
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter 10-digit mobile number" pattern="[0-9]{10}" required>
+            </div>
+
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" id="password" name="password" placeholder="Create password" required>
+            </div>
+
+            <div class="form-group">
+                <label>Confirm Password</label>
+                <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm password" required>
+            </div>
+
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" required> I agree to Terms & Privacy Policy
+                </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-glow" style="width: 100%;">CREATE ACCOUNT</button>
+
+            <p class="signup-link">
+                Already have an account? <a href="login.html">Login here</a>
+            </p>
+        </form>
+    </div>
+</body>
+</html>
