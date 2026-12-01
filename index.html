@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book Flights, Hotels, Buses, Trains, Cabs and Holiday Packages on WanderLuxe - Your ultimate travel partner inspired by MakeMyTrip.">
+    <meta name="keywords" content="travel booking, flights, hotels, buses, trains, holidays, cabs, WanderLuxe">
+    <title>DreamDestinations - Flights, Hotels, Bus, Train & Holiday Bookings</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Sticky Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo">
+                <span class="logo-icon">✈️</span>
+                <span class="logo-text">Dream<span>Destinations</span></span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="flights.html">Flights</a>
+                <a href="hotels.html">Hotels</a>
+                <a href="trains.html">Trains</a>
+                <a href="buses.html">Buses</a>
+                <a href="cabs.html">Cabs</a>
+                <a href="holidays.html">Holidays</a>
+                <a href="bookings.html">My Bookings</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div id="user-auth-section">
+                    <a href="login.html" class="btn btn-outline btn-sm" id="auth-link">Login / Signup</a>
+                </div>
+                <button class="mobile-menu-toggle" id="mobile-menu-btn" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        <!-- Hero Banner Section -->
+        <section class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title animate-fade-in">Discover Your Next Great Adventure</h1>
+                <p class="hero-subtitle animate-fade-in">Book flights, hotels, trains, and cabs with exclusive deals and zero hidden fees.</p>
+
+                <!-- Booking Engine Tabs Card -->
+                <div class="booking-widget animate-slide-up">
+                    <div class="booking-tabs">
+                        <button class="tab-btn active" data-tab="flights">
+                            <span class="tab-icon">✈️</span> Flights
+                        </button>
+                        <button class="tab-btn" data-tab="hotels">
+                            <span class="tab-icon">🏨</span> Hotels
+                        </button>
+                        <button class="tab-btn" data-tab="trains">
+                            <span class="tab-icon">🚆</span> Trains
+                        </button>
+                        <button class="tab-btn" data-tab="buses">
+                            <span class="tab-icon">🚌</span> Buses
+                        </button>
+                        <button class="tab-btn" data-tab="cabs">
+                            <span class="tab-icon">🚕</span> Cabs
+                        </button>
+                        <button class="tab-btn" data-tab="holidays">
+                            <span class="tab-icon">🌴</span> Holidays
+                        </button>
+                    </div>
+
+                    <!-- Flight Search Form -->
+                    <div class="tab-pane active" id="pane-flights">
+                        <form id="hero-flight-form" class="search-form">
+                            <div class="form-row-radio">
+                                <label><input type="radio" name="f-trip" value="one-way" checked> One Way</label>
+                                <label><input type="radio" name="f-trip" value="round-trip"> Round Trip</label>
+                            </div>
+                            <div class="form-grid-4">
+                                <div class="form-group autocomplete-container">
+                                    <label>From</label>
+                                    <input type="text" id="f-from" placeholder="Enter City or Airport" value="Delhi (DEL)" required autocomplete="off">
+                                    <div class="suggestions-box" id="f-from-sugg"></div>
+                                </div>
+                                <div class="form-group autocomplete-container">
+                                    <label>To</label>
+                                    <input type="text" id="f-to" placeholder="Enter City or Airport" value="Mumbai (BOM)" required autocomplete="off">
+                                    <div class="suggestions-box" id="f-to-sugg"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Departure</label>
+                                    <input type="date" id="f-date" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Travellers & Class</label>
+                                    <select id="f-travellers">
+                                        <option value="1-economy">1 Adult, Economy</option>
+                                        <option value="2-economy">2 Adults, Economy</option>
+                                        <option value="1-business">1 Adult, Business</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-submit-row">
+                                <button type="submit" class="btn btn-primary btn-glow">SEARCH FLIGHTS</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Hotel Search Form -->
+                    <div class="tab-pane" id="pane-hotels">
+                        <form id="hero-hotel-form" class="search-form">
+                            <div class="form-grid-4">
+                                <div class="form-group autocomplete-container">
+                                    <label>City / Property / Location</label>
+                                    <input type="text" id="h-city" placeholder="e.g. Goa, Mumbai, Manali" value="Goa" required autocomplete="off">
+                                    <div class="suggestions-box" id="h-city-sugg"></div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Check-in Date</label>
+                                    <input type="date" id="h-checkin" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Check-out Date</label>
+                                    <input type="date" id="h-checkout" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Guests & Rooms</label>
+                                    <select id="h-guests">
+                                        <option value="2-1">2 Adults, 1 Room</option>
+                                        <option value="1-1">1 Adult, 1 Room</option>
+                                        <option value="4-2">4 Adults, 2 Rooms</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-submit-row">
+                                <button type="submit" class="btn btn-primary btn-glow">SEARCH HOTELS</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Train Search Form -->
+                    <div class="tab-pane" id="pane-trains">
+                        <form id="hero-train-form" class="search-form">
+                            <div class="form-grid-4">
+                                <div class="form-group">
+                                    <label>From Station</label>
+                                    <input type="text" id="t-from" placeholder="Source Station" value="New Delhi (NDLS)" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>To Station</label>
+                                    <input type="text" id="t-to" placeholder="Destination Station" value="Howrah (HWH)" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Journey Date</label>
+                                    <input type="date" id="t-date" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Class</label>
+                                    <select id="t-class">
+                                        <option value="all">All Classes</option>
+                                        <option value="3A">AC 3 Tier (3A)</option>
+                                        <option value="2A">AC 2 Tier (2A)</option>
+                                        <option value="SL">Sleeper (SL)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-submit-row">
+                                <button type="submit" class="btn btn-primary btn-glow">SEARCH TRAINS</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Bus Search Form -->
+                    <div class="tab-pane" id="pane-buses">
+                        <form id="hero-bus-form" class="search-form">
+                            <div class="form-grid-3">
+                                <div class="form-group">
+                                    <label>From</label>
+                                    <input type="text" id="b-from" placeholder="Source City" value="Bangalore" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>To</label>
+                                    <input type="text" id="b-to" placeholder="Destination City" value="Goa" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Travel Date</label>
+                                    <input type="date" id="b-date" required>
+                                </div>
+                            </div>
+                            <div class="form-submit-row">
+                                <button type="submit" class="btn btn-primary btn-glow">SEARCH BUSES</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Cab Search Form -->
+                    <div class="tab-pane" id="pane-cabs">
+                        <form id="hero-cab-form" class="search-form">
+                            <div class="form-grid-4">
+                                <div class="form-group">
+                                    <label>Pickup Location</label>
+                                    <input type="text" id="c-pickup" placeholder="Airport or Address" value="IGI Airport, Delhi" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Drop Location</label>
+                                    <input type="text" id="c-drop" placeholder="Destination" value="Agra City" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Pickup Date</label>
+                                    <input type="date" id="c-date" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Pickup Time</label>
+                                    <input type="time" id="c-time" value="10:00" required>
+                                </div>
+                            </div>
+                            <div class="form-submit-row">
+                                <button type="submit" class="btn btn-primary btn-glow">EXPLORE CABS</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Holiday Packages Search -->
+                    <div class="tab-pane" id="pane-holidays">
+                        <form id="hero-holiday-form" class="search-form">
+                            <div class="form-grid-3">
+                                <div class="form-group">
+                                    <label>Starting From</label>
+                                    <input type="text" id="hol-from" value="Delhi" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Destination / Theme</label>
+                                    <select id="hol-dest">
+                                        <option value="all">All Destinations</option>
+                                        <option value="maldives">Maldives Beach Paradise</option>
+                                        <option value="kashmir">Kashmir Valley Retreat</option>
+                                        <option value="switzerland">European Alps (Switzerland)</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Month of Travel</label>
+                                    <select id="hol-month">
+                                        <option value="aug">August 2026</option>
+                                        <option value="sep">September 2026</option>
+                                        <option value="oct">October 2026</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-submit-row">
+                                <button type="submit" class="btn btn-primary btn-glow">VIEW PACKAGES</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Offers Section -->
+        <section class="section container">
+            <div class="section-header">
+                <h2>Supercharged Offers & Deals</h2>
+                <p>Grab massive discounts on your next booking with coupon codes</p>
+            </div>
+            <div class="offers-slider">
+                <div class="offer-card">
+                    <div class="offer-badge">FLIGHTS</div>
+                    <h3>Flat 15% OFF on Domestic Flights</h3>
+                    <p>Use code: <strong>WANDERFLY15</strong>. Valid on all major domestic routes.</p>
+                    <button class="btn btn-sm btn-outline copy-coupon" data-code="WANDERFLY15">Copy Code</button>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">HOTELS</div>
+                    <h3>Stay 3 Nights, Pay for 2</h3>
+                    <p>Use code: <strong>LUXESTAY3</strong>. Applicable across luxury resorts in Goa & Kerala.</p>
+                    <button class="btn btn-sm btn-outline copy-coupon" data-code="LUXESTAY3">Copy Code</button>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">HOLIDAYS</div>
+                    <h3>Explore Europe at ₹74,999/-</h3>
+                    <p>Includes flights, 4-star hotels & guided sightseeing tours.</p>
+                    <a href="holidays.html" class="btn btn-sm btn-primary">Book Now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Destinations -->
+        <section class="section bg-light-alt">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Handpicked Popular Destinations</h2>
+                    <p>Most booked locations by fellow wanderers this season</p>
+                </div>
+                <div class="destinations-grid">
+                    <div class="destination-card" onclick="location.href='hotels.html?city=Goa'">
+                        <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=600&q=80')"></div>
+                        <div class="dest-info">
+                            <h3>Goa</h3>
+                            <p>Sun, Sand & Beach Parties</p>
+                            <span class="dest-price">Hotels from ₹2,499/night</span>
+                        </div>
+                    </div>
+                    <div class="destination-card" onclick="location.href='hotels.html?city=Manali'">
+                        <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=600&q=80')"></div>
+                        <div class="dest-info">
+                            <h3>Manali</h3>
+                            <p>Snow Peaks & Valley Trails</p>
+                            <span class="dest-price">Hotels from ₹1,899/night</span>
+                        </div>
+                    </div>
+                    <div class="destination-card" onclick="location.href='holidays.html?dest=maldives'">
+                        <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=600&q=80')"></div>
+                        <div class="dest-info">
+                            <h3>Maldives</h3>
+                            <p>Overwater Luxury Villas</p>
+                            <span class="dest-price">Packages from ₹49,999</span>
+                        </div>
+                    </div>
+                    <div class="destination-card" onclick="location.href='hotels.html?city=Dubai'">
+                        <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=600&q=80')"></div>
+                        <div class="dest-info">
+                            <h3>Dubai</h3>
+                            <p>Skyscrapers & Desert Safaris</p>
+                            <span class="dest-price">Hotels from ₹4,500/night</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Animated Stats Counter Section -->
+        <section class="section stats-section">
+            <div class="container stats-grid">
+                <div class="stat-item">
+                    <h3 class="counter" data-target="15000000">0</h3>
+                    <p>Happy Travellers</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="500000">0</h3>
+                    <p>Hotel Partners</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="1200">0</h3>
+                    <p>Daily Flights</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="99">0</h3>
+                    <p>% Satisfaction Rate</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Carousel -->
+        <section class="section container">
+            <div class="section-header">
+                <h2>What Our Travelers Say</h2>
+                <p>Real experiences from our community</p>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-card active">
+                    <p class="t-text">"DreamDestinations made booking our honeymoon flight and resort package an absolute breeze. Zero hassle, instant confirmation, and great customer support!"</p>
+                    <div class="t-author">
+                        <h4>Aarav Sharma</h4>
+                        <span>Software Engineer, Bangalore</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="t-text">"The bus seat selection and live tracking features were incredible. The UI is super smooth and lightning fast. Highly recommended!"</p>
+                    <div class="t-author">
+                        <h4>Priya Patel</h4>
+                        <span>Product Designer, Mumbai</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Accordion -->
+        <section class="section bg-light-alt">
+            <div class="container faq-container">
+                <div class="section-header">
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Got questions? We've got answers.</p>
+                </div>
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">How do I cancel my booking and get a refund?</button>
+                        <div class="accordion-content">
+                            <p>You can easily cancel any booking by navigating to "My Bookings", selecting the specific trip, and clicking "Cancel Booking". Refunds are processed instantly to your original payment method as per our cancellation policy.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header">Are there any hidden charges during checkout?</button>
+                        <div class="accordion-content">
+                            <p>No! WanderLuxe believes in 100% price transparency. The price you see on the search results page includes all applicable taxes and standard service fees.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header">How can I apply discount coupon codes?</button>
+                        <div class="accordion-content">
+                            <p>During the final payment/checkout modal, you can enter any active coupon code (such as WANDERFLY15) to receive instant discounts on your booking total.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Subscription -->
+        <section class="newsletter-section">
+            <div class="container newsletter-box">
+                <h2>Unlock Secret Travel Deals</h2>
+                <p>Subscribe to our newsletter and get exclusive flight deals and discount coupons directly in your inbox.</p>
+                <form id="newsletter-form" class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Professional Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="brand-logo footer-logo">
+                    <span class="logo-icon">✈️</span>
+                    <span class="logo-text">Dream<span>Destinations</span></span>
+                </a>
+                <p class="footer-desc">Your ultimate companion for seamless flights, hotel stays, train reservations, and breathtaking holiday getaways.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook">🌐</a>
+                    <a href="#" aria-label="Twitter">🐦</a>
+                    <a href="#" aria-label="Instagram">📸</a>
+                    <a href="#" aria-label="LinkedIn">💼</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="flights.html">Flight Bookings</a></li>
+                    <li><a href="hotels.html">Hotel Stays</a></li>
+                    <li><a href="trains.html">Train Tickets</a></li>
+                    <li><a href="buses.html">Bus Travel</a></li>
+                    <li><a href="cabs.html">Cab Rentals</a></li>
+                    <li><a href="holidays.html">Holiday Packages</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company & Support</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="bookings.html">My Bookings</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Top Destinations</h4>
+                <ul>
+                    <li><a href="hotels.html?city=Goa">Hotels in Goa</a></li>
+                    <li><a href="hotels.html?city=Manali">Hotels in Manali</a></li>
+                    <li><a href="holidays.html?dest=maldives">Maldives Packages</a></li>
+                    <li><a href="flights.html">Delhi to Mumbai Flights</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Built by ......... Developed as a Frontend Portfolio Project.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll to Top">↑</button>
+
+    <!-- Global Scripts -->
+    <script src="js/theme.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/booking.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
