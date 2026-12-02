@@ -21,42 +21,125 @@
                 <a href="index.html">Home</a><a href="flights.html">Flights</a><a href="hotels.html">Hotels</a><a href="trains.html">Trains</a><a href="buses.html" class="active">Buses</a><a href="cabs.html">Cabs</a><a href="holidays.html">Holidays</a><a href="bookings.html">My Bookings</a>
             </nav>
             <div class="nav-actions">
-                <div id="user-auth-section"><a href="login.html" class="btn btn-outline btn-sm" id="auth-link">Login / Signup</a></div>
-            </div>
+                <div class="nav-actions"><a href="login.html" class="btn btn-primary btn-sm">Login / Signup</a></div>            </div>
         </div>
     </header>
 
-    <main class="page-container container">
-        <div class="page-header-banner">
-            <h1>Bus Ticket Booking & Seat Selection</h1>
-            <p>Volvo, AC Sleeper & Luxury buses with live seat layouts.</p>
-        </div>
-        <div class="search-modifier-card">
-            <div class="inline-search-grid">
-                <div><label>From</label><input type="text" id="bus-from" value="Bangalore"></div>
-                <div><label>To</label><input type="text" id="bus-to" value="Goa"></div>
-                <div><label>Date</label><input type="date" id="bus-date"></div>
-                <div><button class="btn btn-primary" id="modify-bus-search" style="margin-top: 22px;">Search Buses</button></div>
+    <main class="page-container">
+        <div class="container">
+            <div class="page-header-banner">
+                <h1>Bus Ticket Booking</h1>
+                <p>Check live availability, seat status, and book instantly.</p>
+            </div>
+
+            <div class="search-modifier-card">
+                <form action="buses.html" method="get" class="inline-search-grid">
+                    <div><label>FROM CITY</label><input type="text" value="Hyderabad" required></div>
+                    <div><label>TO CITY</label><input type="text" value="Bangalore" required></div>
+                    <div><label>JOURNEY DATE</label><input type="date" value="2026-12-02" required></div>
+                    <div><a type="submit" class="btn btn-primary" href="buses.html">Search Buses</a></div>
+                </form>
+            </div>
+
+            <div class="buses-layout">
+                <div class="buses-filter">
+                    <h3>Filter Buses</h3>
+                    <h4>Bus Type</h4>
+                    <label><input type="checkbox" checked> AC Sleeper</label><br>
+                    <label><input type="checkbox" checked> AC Seater</label><br>
+                    <label><input type="checkbox" checked> Non-AC Sleeper</label><br>
+                    <label><input type="checkbox" checked> Volvo Multi-Axle</label><br><br>
+                    <h4>Departure Time</h4>
+                    <label><input type="checkbox" checked> Morning (6AM - 12PM)</label><br>
+                    <label><input type="checkbox" checked> Afternoon (12PM - 6PM)</label><br>
+                    <label><input type="checkbox" checked> Night (6PM - 12AM)</label><br><br>
+                    <h4>Sort By Price</h4>
+                    <label><input type="radio" name="sort" checked> Price: Low to High</label><br>
+                    <label><input type="radio" name="sort"> Price: High to Low</label><br>
+                </div>
+
+                <div class="buses-list">
+
+                    <div class="bus-box">
+                        <div class="bus-left"><h3>Orange Travels • Hyderabad → Bangalore</h3><p>21:30 - 06:00 | 8h 30m | AC Sleeper</p><span>WiFi • Charging Point • Blanket • Available</span></div>
+                        <div class="bus-right"><h2>₹1,199</h2><span>AC Sleeper</span><a class="book-btn" data-name="Orange Travels • Hyderabad → Bangalore" data-price="1199" href="bus-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="bus-box">
+                        <div class="bus-left"><h3>SRS Travels • Hyderabad → Bangalore</h3><p>22:00 - 06:30 | 8h 30m | AC Sleeper</p><span>WiFi • Charging Point • Water Bottle • Available</span></div>
+                        <div class="bus-right"><h2>₹1,099</h2><span>AC Sleeper</span><a class="book-btn" data-name="SRS Travels • Hyderabad → Bangalore" data-price="1099" href="bus-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="bus-box">
+                        <div class="bus-left"><h3>VRL Travels • Hyderabad → Bangalore</h3><p>22:30 - 07:00 | 8h 30m | Volvo Multi-Axle</p><span>WiFi • Charging Point • Blanket • Available</span></div>
+                        <div class="bus-right"><h2>₹1,299</h2><span>Volvo</span><a class="book-btn" data-name="VRL Travels • Hyderabad → Bangalore" data-price="1299" href="bus-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="bus-box">
+                        <div class="bus-left"><h3>Kaveri Travels • Hyderabad → Bangalore</h3><p>20:45 - 05:30 | 8h 45m | AC Sleeper</p><span>Charging Point • Blanket • Available</span></div>
+                        <div class="bus-right"><h2>₹999</h2><span>AC Sleeper</span><a class="book-btn" data-name="Kaveri Travels • Hyderabad → Bangalore" data-price="999" href="bus-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="bus-box">
+                        <div class="bus-left"><h3>Garuda Travels • Hyderabad → Bangalore</h3><p>23:00 - 07:30 | 8h 30m | AC Sleeper</p><span>WiFi • Charging Point • Available</span></div>
+                        <div class="bus-right"><h2>₹1,149</h2><span>AC Sleeper</span><a class="book-btn" data-name="Garuda Travels • Hyderabad → Bangalore" data-price="1149" href="bus-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="bus-box">
+                        <div class="bus-left"><h3>Morning Star Travels • Hyderabad → Vijayawada</h3><p>06:00 - 11:00 | 5h 00m | AC Seater</p><span>WiFi • Charging Point • Water Bottle • Available</span></div>
+                        <div class="bus-right"><h2>₹649</h2><span>AC Seater</span><a class="book-btn" data-name="Morning Star Travels • Hyderabad → Vijayawada" data-price="649" href="bus-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="bus-box">
+                        <div class="bus-left"><h3>SVR Travels • Hyderabad → Vijayawada</h3><p>07:30 - 12:30 | 5h 00m | AC Seater</p><span>Charging Point • Water Bottle • Available</span></div>
+                        <div class="bus-right"><h2>₹599</h2><span>AC Seater</span><a class="book-btn" data-name="SVR Travels • Hyderabad → Vijayawada" data-price="599" href="bus-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="bus-box">
+                        <div class="bus-left"><h3>Orange Travels • Hyderabad → Chennai</h3><p>21:00 - 07:00 | 10h 00m | AC Sleeper</p><span>WiFi • Charging Point • Blanket • Available</span></div>
+                        <div class="bus-right"><h2>₹1,399</h2><span>AC Sleeper</span><a class="book-btn" data-name="Orange Travels • Hyderabad → Chennai" data-price="1399" href="bus-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="bus-box">
+                        <div class="bus-left"><h3>SRS Travels • Hyderabad → Chennai</h3><p>22:15 - 08:15 | 10h 00m | Volvo Multi-Axle</p><span>WiFi • Charging Point • Blanket • Available</span></div>
+                        <div class="bus-right"><h2>₹1,499</h2><span>Volvo</span><a class="book-btn" data-name="SRS Travels • Hyderabad → Chennai" data-price="1499" href="bus-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="bus-box">
+                        <div class="bus-left"><h3>TSRTC Garuda Plus • Hyderabad → Visakhapatnam</h3><p>21:30 - 06:30 | 9h 00m | AC Sleeper</p><span>Charging Point • Blanket • Available</span></div>
+                        <div class="bus-right"><h2>₹1,050</h2><span>AC Sleeper</span><a class="book-btn" data-name="TSRTC Garuda Plus • Hyderabad → Visakhapatnam" data-price="1050" href="bus-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="bus-box">
+                        <div class="bus-left"><h3>APSRTC Super Luxury • Hyderabad → Tirupati</h3><p>20:00 - 06:00 | 10h 00m | AC Sleeper</p><span>Charging Point • Water Bottle • Available</span></div>
+                        <div class="bus-right"><h2>₹950</h2><span>AC Sleeper</span><a class="book-btn" data-name="APSRTC Super Luxury • Hyderabad → Tirupati" data-price="950" href="bus-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="bus-box">
+                        <div class="bus-left"><h3>VRL Travels • Hyderabad → Goa</h3><p>18:30 - 08:00 | 13h 30m | AC Sleeper</p><span>WiFi • Charging Point • Blanket • Available</span></div>
+                        <div class="bus-right"><h2>₹1,599</h2><span>AC Sleeper</span><a class="book-btn" data-name="VRL Travels • Hyderabad → Goa" data-price="1599" href="bus-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="bus-box">
+                        <div class="bus-left"><h3>Kesineni Travels • Hyderabad → Ongole</h3><p>08:00 - 13:00 | 5h 00m | Non-AC Seater</p><span>Charging Point • Available</span></div>
+                        <div class="bus-right"><h2>₹399</h2><span>Non-AC</span><a class="book-btn" data-name="Kesineni Travels • Hyderabad → Ongole" data-price="399" href="bus-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="bus-box">
+                        <div class="bus-left"><h3>Diwa Travels • Hyderabad → Warangal</h3><p>07:00 - 09:30 | 2h 30m | AC Seater</p><span>Charging Point • Water Bottle • Available</span></div>
+                        <div class="bus-right"><h2>₹299</h2><span>AC Seater</span><a class="book-btn" data-name="Diwa Travels • Hyderabad → Warangal" data-price="299" href="bus-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="bus-box">
+                        <div class="bus-left"><h3>Orange Travels • Hyderabad → Mumbai</h3><p>19:00 - 09:00 | 14h 00m | AC Sleeper</p><span>WiFi • Charging Point • Blanket • Snacks • Available</span></div>
+                        <div class="bus-right"><h2>₹1,799</h2><span>AC Sleeper</span><a class="book-btn" data-name="Orange Travels • Hyderabad → Mumbai" data-price="1799" href="bus-booking.html">Book Now</a></div>
+                    </div>
+
+                </div>
             </div>
         </div>
-        <div class="results-content" id="buses-results-container" style="max-width: 100%;"></div>
     </main>
 
-    <!-- Modal template -->
-    <div id="booking-modal" class="modal-overlay">
-        <div class="modal-card">
-            <h2>Book Bus Ticket</h2>
-            <div id="modal-item-summary"></div>
-            <form id="checkout-form">
-                <div class="form-group"><label>Passenger Name</label><input type="text" id="p-name" required></div>
-                <div class="form-group"><label>Email</label><input type="email" id="p-email" required></div>
-                <div class="modal-pricing-summary"><p>Total Payable: <strong id="modal-final-price">₹0</strong></p></div>
-                <div class="modal-actions">
-                    <button type="button" class="btn btn-outline" id="close-modal-btn">Cancel</button>
-                    <button type="submit" class="btn btn-primary">Book Now</button>
-                </div>
-            </form>
-        </div>
-    </div>
+    <footer class="footer"><div class="container"><div class="footer-bottom"><p>&copy; 2025 DreamDestinations. All rights reserved.</p></div></div></footer>
 </body>
 </html>

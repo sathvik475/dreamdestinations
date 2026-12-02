@@ -21,34 +21,82 @@
                 <a href="index.html">Home</a><a href="flights.html">Flights</a><a href="hotels.html">Hotels</a><a href="trains.html">Trains</a><a href="buses.html">Buses</a><a href="cabs.html">Cabs</a><a href="holidays.html" class="active">Holidays</a><a href="bookings.html">My Bookings</a>
             </nav>
             <div class="nav-actions">
-                <div id="user-auth-section"><a href="login.html" class="btn btn-outline btn-sm" id="auth-link">Login / Signup</a></div>
+                <div class="nav-actions"><a href="login.html" class="btn btn-primary btn-sm">Login / Signup</a></div>
             </div>
         </div>
     </header>
 
-    <main class="page-container container">
-        <div class="page-header-banner">
-            <h1>Curated Holiday Tour Packages</h1>
-            <p>All-inclusive tours with flights, luxury hotels, and guided sightseeing.</p>
+    <main class="page-container">
+        <div class="container">
+            <div class="page-header-banner">
+                <h1>Holiday Packages</h1>
+                <p>Flight + Hotel + Sightseeing — all in one package.</p>
+            </div>
+
+            <div class="search-modifier-card">
+                <form action="holidays.html" method="get" class="inline-search-grid">
+                    <div><label>DESTINATION</label><input type="text" value="Goa" required></div>
+                    <div><label>TRAVEL DATE</label><input type="date" value="2026-12-02" required></div>
+                    <div><label>TRAVELLERS</label><input type="text" value="2 Adults" required></div>
+                    <div><a type="submit" class="btn btn-primary" href="holidays.html">Search Packages</a></div>
+                </form>
+            </div>
+
+            <div class="holidays-layout">
+                <div class="holidays-filter">
+                    <h3>Filter Packages</h3>
+                    <h4>Package Type</h4>
+                    <label><input type="checkbox" checked> Honeymoon</label><br>
+                    <label><input type="checkbox" checked> Family Trip</label><br>
+                    <label><input type="checkbox" checked> Adventure</label><br>
+                    <label><input type="checkbox" checked> Beach Holiday</label><br><br>
+                    <h4>Duration</h4>
+                    <label><input type="checkbox" checked> 3N / 4D</label><br>
+                    <label><input type="checkbox" checked> 4N / 5D</label><br>
+                    <label><input type="checkbox" checked> 5N / 6D</label><br>
+                    <label><input type="checkbox"> 6N / 7D</label><br><br>
+                    <h4>Sort By Price</h4>
+                    <label><input type="radio" name="sort" checked> Price: Low to High</label><br>
+                    <label><input type="radio" name="sort"> Price: High to Low</label><br>
+                </div>
+
+                <div class="holidays-list">
+
+                    <div class="holiday-box"><div class="holiday-left"><h3>Goa Beach Escape • 3N / 4D</h3><p>Flight + 4★ Hotel + Breakfast + North Goa Tour</p><span>Honeymoon • Beach • Available</span></div><div class="holiday-right"><h2>₹19,999</h2><span>/ person</span><a class="book-btn" data-name="Goa Beach Escape • 3N / 4D" data-price="19999" href="holiday-booking.html">Book Now</a></div></div>
+
+                    <div class="holiday-box"><div class="holiday-left"><h3>Manali Honeymoon Special • 4N / 5D</h3><p>Flight + 4★ Hotel + Breakfast + Solang Valley Tour</p><span>Honeymoon • Hills • Available</span></div><div class="holiday-right"><h2>₹24,999</h2><span>/ person</span><a class="book-btn" data-name="Manali Honeymoon Special • 4N / 5D" data-price="24999" href="holiday-booking.html">Book Now</a></div></div>
+
+                    <div class="holiday-box"><div class="holiday-left"><h3>Kerala Backwaters • 5N / 6D</h3><p>Flight + Houseboat + Breakfast + Alleppey Tour</p><span>Family • Backwaters • Available</span></div><div class="holiday-right"><h2>₹29,999</h2><span>/ person</span><a class="book-btn" data-name="Kerala Backwaters • 5N / 6D" data-price="29999" href="holiday-booking.html">Book Now</a></div></div>
+
+                    <div class="holiday-box"><div class="holiday-left"><h3>Andaman Island Trip • 4N / 5D</h3><p>Flight + 4★ Hotel + Breakfast + Scuba Diving</p><span>Beach • Adventure • Available</span></div><div class="holiday-right"><h2>₹34,999</h2><span>/ person</span><a class="book-btn" data-name="Andaman Island Trip • 4N / 5D" data-price="34999" href="holiday-booking.html">Book Now</a></div></div>
+
+                    <div class="holiday-box"><div class="holiday-left"><h3>Jaipur Royal Tour • 3N / 4D</h3><p>Flight + 4★ Hotel + Breakfast + City Palace Tour</p><span>Family • Heritage • Available</span></div><div class="holiday-right"><h2>₹16,999</h2><span>/ person</span><a class="book-btn" data-name="Jaipur Royal Tour • 3N / 4D" data-price="16999" href="holiday-booking.html">Book Now</a></div></div>
+
+                    <div class="holiday-box"><div class="holiday-left"><h3>Darjeeling Hills • 4N / 5D</h3><p>Flight + 3★ Hotel + Breakfast + Toy Train Ride</p><span>Family • Hills • Available</span></div><div class="holiday-right"><h2>₹21,999</h2><span>/ person</span><a class="book-btn" data-name="Darjeeling Hills • 4N / 5D" data-price="21999" href="holiday-booking.html">Book Now</a></div></div>
+
+                    <div class="holiday-box"><div class="holiday-left"><h3>Udaipur Lake City • 3N / 4D</h3><p>Flight + 4★ Hotel + Breakfast + Lake Pichola Cruise</p><span>Honeymoon • Heritage • Available</span></div><div class="holiday-right"><h2>₹18,999</h2><span>/ person</span><a class="book-btn" data-name="Udaipur Lake City • 3N / 4D" data-price="18999" href="holiday-booking.html">Book Now</a></div></div>
+
+                    <div class="holiday-box"><div class="holiday-left"><h3>Shimla - Manali Combo • 6N / 7D</h3><p>Flight + 4★ Hotel + Breakfast + Kufri + Solang</p><span>Family • Hills • Available</span></div><div class="holiday-right"><h2>₹32,999</h2><span>/ person</span><a class="book-btn" data-name="Shimla - Manali Combo • 6N / 7D" data-price="32999" href="holiday-booking.html">Book Now</a></div></div>
+
+                    <div class="holiday-box"><div class="holiday-left"><h3>Dubai Luxury Trip • 4N / 5D</h3><p>Flight + 5★ Hotel + Breakfast + Burj Khalifa + Desert Safari</p><span>Luxury • International • Available</span></div><div class="holiday-right"><h2>₹69,999</h2><span>/ person</span><a class="book-btn" data-name="Dubai Luxury Trip • 4N / 5D" data-price="69999" href="holiday-booking.html">Book Now</a></div></div>
+
+                    <div class="holiday-box"><div class="holiday-left"><h3>Singapore - Malaysia • 5N / 6D</h3><p>Flight + 4★ Hotel + Breakfast + Universal Studios</p><span>Family • International • Available</span></div><div class="holiday-right"><h2>₹79,999</h2><span>/ person</span><a class="book-btn" data-name="Singapore - Malaysia • 5N / 6D" data-price="79999" href="holiday-booking.html">Book Now</a></div></div>
+
+                    <div class="holiday-box"><div class="holiday-left"><h3>Thailand Beach Trip • 4N / 5D</h3><p>Flight + 4★ Hotel + Breakfast + Phi Phi Island Tour</p><span>Beach • International • Available</span></div><div class="holiday-right"><h2>₹54,999</h2><span>/ person</span><a class="book-btn" data-name="Thailand Beach Trip • 4N / 5D" data-price="54999" href="holiday-booking.html">Book Now</a></div></div>
+
+                    <div class="holiday-box"><div class="holiday-left"><h3>Bali Honeymoon • 5N / 6D</h3><p>Flight + 5★ Villa + Breakfast + Couple Spa</p><span>Honeymoon • International • Available</span></div><div class="holiday-right"><h2>₹89,999</h2><span>/ person</span><a class="book-btn" data-name="Bali Honeymoon • 5N / 6D" data-price="89999" href="holiday-booking.html">Book Now</a></div></div>
+
+                    <div class="holiday-box"><div class="holiday-left"><h3>Kashmir Paradise • 5N / 6D</h3><p>Flight + Houseboat + Breakfast + Gulmarg Tour</p><span>Family • Hills • Available</span></div><div class="holiday-right"><h2>₹36,999</h2><span>/ person</span><a class="book-btn" data-name="Kashmir Paradise • 5N / 6D" data-price="36999" href="holiday-booking.html">Book Now</a></div></div>
+
+                    <div class="holiday-box"><div class="holiday-left"><h3>Ooty - Coorg Hills • 3N / 4D</h3><p>Flight + 3★ Hotel + Breakfast + Tea Estate Tour</p><span>Family • Hills • Available</span></div><div class="holiday-right"><h2>₹15,999</h2><span>/ person</span><a class="book-btn" data-name="Ooty - Coorg Hills • 3N / 4D" data-price="15999" href="holiday-booking.html">Book Now</a></div></div>
+
+                    <div class="holiday-box"><div class="holiday-left"><h3>Rishikesh Adventure • 3N / 4D</h3><p>Train + Camp + Breakfast + River Rafting + Trek</p><span>Adventure • Hills • Available</span></div><div class="holiday-right"><h2>₹12,999</h2><span>/ person</span><a class="book-btn" data-name="Rishikesh Adventure • 3N / 4D" data-price="12999" href="holiday-booking.html">Book Now</a></div></div>
+
+                </div>
+            </div>
         </div>
-        <div class="results-content" id="holidays-results-container" style="max-width: 100%;"></div>
     </main>
 
-    <!-- Modal template -->
-    <div id="booking-modal" class="modal-overlay">
-        <div class="modal-card">
-            <h2>Book Holiday Package</h2>
-            <div id="modal-item-summary"></div>
-            <form id="checkout-form">
-                <div class="form-group"><label>Lead Traveler Name</label><input type="text" id="p-name" required></div>
-                <div class="form-group"><label>Email</label><input type="email" id="p-email" required></div>
-                <div class="modal-pricing-summary"><p>Total Payable: <strong id="modal-final-price">₹0</strong></p></div>
-                <div class="modal-actions">
-                    <button type="button" class="btn btn-outline" id="close-modal-btn">Cancel</button>
-                    <button type="submit" class="btn btn-primary">Confirm Package</button>
-                </div>
-            </form>
-        </div>
-    </div>
+    <footer class="footer"><div class="container"><div class="footer-bottom"><p>&copy; 2025 DreamDestinations. All rights reserved.</p></div></div></footer>
 </body>
 </html>

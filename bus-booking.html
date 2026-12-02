@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Booking Details - DreamDestinations</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo"><span>🚌</span><span class="logo-text">Dream<span>Destinations</span></span></a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a><a href="flights.html">Flights</a><a href="hotels.html">Hotels</a><a href="trains.html">Trains</a><a href="buses.html" class="active">Buses</a><a href="cabs.html">Cabs</a><a href="packages.html">Holidays</a><a href="bookings.html">My Bookings</a>
+            </nav>
+            <div class="nav-actions"><a href="login.html" class="btn btn-primary btn-sm">Login / Signup</a></div>
+        </div>
+    </header>
+
+    <div class="modal-overlay">
+        <div class="modal-card">
+            <h2>Complete Your Bus Booking</h2>
+            <div id="modal-item-summary">
+                <p><strong>Orange Travels • Hyderabad → Bangalore</strong><br>21:30 - 06:00 | 8h 30m | AC Sleeper<br>02 Dec 2026 | Seat: L1, L2 | 2 Passengers</p>
+            </div>
+            <form action="bookings.html" method="get">
+                <div class="form-group"><label>Passenger Full Name</label><input type="text" placeholder="John Doe" required></div>
+                <div class="form-group"><label>Email Address for E-Ticket</label><input type="email" placeholder="john@example.com" required></div>
+                <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="98765 43210" required></div>
+                <div class="form-group"><label>Select Seat</label><select required><option value="">Select Seat</option><option>Window Seat - L1</option><option selected>Lower Berth - L1, L2</option><option>Upper Berth - U1, U2</option></select></div>
+                <div class="form-group"><label>Promo / Coupon Code</label><div class="promo-row"><input type="text" placeholder="e.g. WANDERFLY15"><a href="bus-booking.html" class="btn btn-outline btn-sm">Apply</a></div><small style="color:#16a34a;">Try WANDERFLY15 for 15% off</small></div>
+                <div class="form-group"><label>Payment Method</label><select required><option value="">Select Payment</option><option>UPI</option><option>Card</option><option>Net Banking</option><option>Pay at Bus</option></select></div>
+                <div class="modal-pricing-summary">
+                    <p>Ticket Price: <span>₹1,199</span></p>
+                    <p>Discount: <span>- ₹0</span></p>
+                    <p><strong>Total Payable: <span>₹1,199</span></strong></p>
+                </div>
+                <div class="modal-actions">
+                    <a href="buses.html" class="btn btn-outline">Cancel</a>
+                    <a href="bookings.html" class="btn btn-primary">Confirm & Pay</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

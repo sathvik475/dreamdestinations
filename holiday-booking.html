@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holiday Booking Details - DreamDestinations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div id="loader" class="loader-overlay" style="display:none;"><div class="loader-spinner"></div></div>
+    <div id="toast-container" class="toast-container"></div>
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo"><span class="logo-icon">✈️</span><span class="logo-text">Dream<span>Destinations</span></span></a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a><a href="flights.html">Flights</a><a href="hotels.html">Hotels</a><a href="trains.html">Trains</a><a href="buses.html">Buses</a><a href="cabs.html">Cabs</a><a href="holidays.html" class="active">Holidays</a><a href="bookings.html">My Bookings</a>
+            </nav>
+            <div class="nav-actions">
+                <div id="user-auth-section"><a href="login.html" class="btn btn-outline btn-sm" id="auth-link">Login / Signup</a></div>
+            </div>
+        </div>
+    </header>
+
+    <div class="modal-overlay">
+        <div class="modal-card">
+            <h2>Complete Your Holiday Booking</h2>
+            <div id="modal-item-summary">
+                <p><strong>Goa Beach Escape • 3N / 4D</strong><br>Flight + 4★ Hotel + Breakfast + North Goa Tour<br>02 Dec 2026 | 2 Adults | Honeymoon Package</p>
+            </div>
+            <form action="bookings.html" method="get">
+                <div class="form-group"><label>Passenger Full Name</label><input type="text" placeholder="John Doe" required></div>
+                <div class="form-group"><label>Email Address for E-Ticket</label><input type="email" placeholder="john@example.com" required></div>
+                <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="98765 43210" required></div>
+                <div class="form-group"><label>Travel Date</label><input type="date" value="2026-12-02" required></div>
+                <div class="form-group"><label>Travellers</label><select required><option value="">Select Travellers</option><option selected>2 Adults</option><option>2 Adults + 1 Child</option><option>4 Adults</option><option>Family (2+2)</option></select></div>
+                <div class="form-group"><label>Promo / Coupon Code</label><div class="promo-row"><input type="text" placeholder="e.g. WANDERFLY15"><a href="holiday-booking.html" class="btn btn-outline btn-sm">Apply</a></div><small style="color:#16a34a;">Try WANDERFLY15 for 15% off</small></div>
+                <div class="form-group"><label>Payment Method</label><select required><option value="">Select Payment</option><option>UPI</option><option>Card</option><option>Net Banking</option><option>EMI</option></select></div>
+                <div class="modal-pricing-summary">
+                    <p>Package Price: <span>₹19,999</span></p>
+                    <p>Discount: <span>- ₹0</span></p>
+                    <p><strong>Total Payable: <span>₹19,999</span></strong></p>
+                </div>
+                <div class="modal-actions">
+                    <a href="holidays.html" class="btn btn-outline">Cancel</a>
+                    <a href="bookings.html" class="btn btn-primary">Confirm & Pay</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

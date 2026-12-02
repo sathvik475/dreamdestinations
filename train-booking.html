@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Booking - DreamDestinations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div id="loader" class="loader-overlay" style="display:none;"><div class="loader-spinner"></div></div>
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Sticky Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo">
+                <span class="logo-icon">✈️</span>
+                <span class="logo-text">Dream<span>Destinations</span></span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="flights.html" class="active">Flights</a>
+                <a href="hotels.html">Hotels</a>
+                <a href="trains.html">Trains</a>
+                <a href="buses.html">Buses</a>
+                <a href="cabs.html">Cabs</a>
+                <a href="holidays.html">Holidays</a>
+                <a href="bookings.html">My Bookings</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme"><span class="theme-icon">🌙</span></button>
+                <div id="user-auth-section"><a href="login.html" class="btn btn-outline btn-sm" id="auth-link">Login / Signup</a></div>
+            </div>
+        </div>
+    </header>
+    <div id="booking-modal" class="modal-overlay">
+        <div class="modal-card">
+            <h2>Complete Your Train Booking</h2>
+            <div id="modal-item-summary">
+                <p><strong>12302 Howrah Rajdhani Express</strong><br>01:00PM - 11:00AM | 22h 00m </p>
+            </div>
+            <form id="checkout-form">
+                <div class="form-group">
+                    <label>Passenger Full Name</label>
+                    <input type="text" id="p-name" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label>Email Address for E-Ticket</label>
+                    <input type="email" id="p-email" placeholder="john@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Promo / Coupon Code</label>
+                    <div class="promo-row">
+                        <input type="text" id="promo-code-input" placeholder="e.g. WANDERFLY15">
+                        <button type="button" id="apply-promo-btn" class="btn btn-outline btn-sm">Apply</button>
+                    </div>
+                </div>
+                <div class="modal-pricing-summary">
+                    <p>Total Payable: <strong id="modal-final-price">₹3,899</strong></p>
+                </div>
+                <div class="modal-actions">
+                    <a href="trains.html" class="btn btn-outline">Cancel</a>
+                    <a href="bookings.html" class="btn btn-primary">Confirm & Pay</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

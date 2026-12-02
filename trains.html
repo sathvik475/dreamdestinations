@@ -21,42 +21,127 @@
                 <a href="index.html">Home</a><a href="flights.html">Flights</a><a href="hotels.html">Hotels</a><a href="trains.html" class="active">Trains</a><a href="buses.html">Buses</a><a href="cabs.html">Cabs</a><a href="holidays.html">Holidays</a><a href="bookings.html">My Bookings</a>
             </nav>
             <div class="nav-actions">
-                <div id="user-auth-section"><a href="login.html" class="btn btn-outline btn-sm" id="auth-link">Login / Signup</a></div>
+                <div class="nav-actions"><a href="login.html" class="btn btn-primary btn-sm">Login / Signup</a></div>
             </div>
         </div>
     </header>
 
-    <main class="page-container container">
-        <div class="page-header-banner">
-            <h1>IRCTC Train Ticket Booking</h1>
-            <p>Check live availability, seat status, and book instantly.</p>
-        </div>
-        <div class="search-modifier-card">
-            <div class="inline-search-grid">
-                <div><label>From Station</label><input type="text" id="train-from" value="New Delhi (NDLS)"></div>
-                <div><label>To Station</label><input type="text" id="train-to" value="Howrah (HWH)"></div>
-                <div><label>Journey Date</label><input type="date" id="train-date"></div>
-                <div><button class="btn btn-primary" id="modify-train-search" style="margin-top: 22px;">Search Trains</button></div>
+    <main class="page-container">
+        <div class="container">
+            <div class="page-header-banner">
+                <h1>IRCTC Train Ticket Booking</h1>
+                <p>Check live availability, seat status, and book instantly.</p>
+            </div>
+
+            <div class="search-modifier-card">
+                <form action="trains.html" method="get" class="inline-search-grid">
+                    <div><label>FROM STATION</label><input type="text" value="New Delhi (NDLS)" required></div>
+                    <div><label>TO STATION</label><input type="text" value="Howrah (HWH)" required></div>
+                    <div><label>JOURNEY DATE</label><input type="date" value="2026-12-02" required></div>
+                    <div><a type="submit" class="btn btn-primary" href="trains.html">Search Trains</a></div>
+                </form>
+            </div>
+
+            <div class="trains-layout">
+                <div class="trains-filter">
+                    <h3>Filter Trains</h3>
+                    <h4>Class</h4>
+                    <label><input type="checkbox" checked> AC 1st Class (1A)</label><br>
+                    <label><input type="checkbox" checked> AC 2 Tier (2A)</label><br>
+                    <label><input type="checkbox" checked> AC 3 Tier (3A)</label><br>
+                    <label><input type="checkbox" checked> Sleeper (SL)</label><br><br>
+                    <h4>Train Type</h4>
+                    <label><input type="checkbox" checked> Rajdhani</label><br>
+                    <label><input type="checkbox" checked> Shatabdi</label><br>
+                    <label><input type="checkbox" checked> Duronto</label><br>
+                    <label><input type="checkbox" checked> Express</label><br><br>
+                    <h4>Sort By Price</h4>
+                    <label><input type="radio" name="sort" checked> Price: Low to High</label><br>
+                    <label><input type="radio" name="sort"> Price: High to Low</label><br>
+                </div>
+
+                <div class="trains-list">
+
+                    <div class="train-box">
+                        <div class="train-left"><h3>12302 Howrah Rajdhani Express</h3><p>16:55 - 09:55 | 17h 00m | NDLS → HWH</p><span>AC 1A • AC 2A • AC 3A | Pantry Car • Available</span></div>
+                        <div class="train-right"><h2>₹2,450</h2><span>AC 3A</span><a class="book-btn" data-name="12302 Howrah Rajdhani Express • NDLS → HWH" data-price="2450" href="train-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="train-box">
+                        <div class="train-left"><h3>12306 Howrah Rajdhani (via Patna)</h3><p>17:00 - 09:05 | 16h 05m | NDLS → HWH</p><span>AC 1A • AC 2A • AC 3A | Pantry Car • Available</span></div>
+                        <div class="train-right"><h2>₹2,380</h2><span>AC 3A</span><a class="book-btn" data-name="12306 Howrah Rajdhani (via Patna) • NDLS → HWH" data-price="2380" href="train-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="train-box">
+                        <div class="train-left"><h3>12260 Sealdah Duronto Express</h3><p>19:15 - 10:20 | 15h 05m | NDLS → SDAH</p><span>AC 1A • AC 2A • AC 3A | Pantry Car • Available</span></div>
+                        <div class="train-right"><h2>₹2,290</h2><span>AC 3A</span><a class="book-btn" data-name="12260 Sealdah Duronto Express • NDLS → SDAH" data-price="2290" href="train-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="train-box">
+                        <div class="train-left"><h3>12314 Sealdah Rajdhani Express</h3><p>16:10 - 08:20 | 16h 10m | NDLS → SDAH</p><span>AC 1A • AC 2A • AC 3A | Pantry Car • Available</span></div>
+                        <div class="train-right"><h2>₹2,420</h2><span>AC 3A</span><a class="book-btn" data-name="12314 Sealdah Rajdhani Express • NDLS → SDAH" data-price="2420" href="train-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="train-box">
+                        <div class="train-left"><h3>12002 Bhopal Shatabdi Express</h3><p>06:00 - 14:00 | 8h 00m | NDLS → BPL</p><span>CC • EC | Pantry Car • Available</span></div>
+                        <div class="train-right"><h2>₹1,150</h2><span>Chair Car</span><a class="book-btn" data-name="12002 Bhopal Shatabdi Express • NDLS → BPL" data-price="1150" href="train-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="train-box">
+                        <div class="train-left"><h3>12004 Lucknow Shatabdi Express</h3><p>06:10 - 12:30 | 6h 20m | NDLS → LKO</p><span>CC • EC | Pantry Car • Available</span></div>
+                        <div class="train-right"><h2>₹980</h2><span>Chair Car</span><a class="book-btn" data-name="12004 Lucknow Shatabdi Express • NDLS → LKO" data-price="980" href="train-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="train-box">
+                        <div class="train-left"><h3>12050 Gatimaan Express</h3><p>08:10 - 09:50 | 1h 40m | NZM → AGC</p><span>CC • EC | Pantry Car • Available</span></div>
+                        <div class="train-right"><h2>₹750</h2><span>Chair Car</span><a class="book-btn" data-name="12050 Gatimaan Express • NZM → AGC" data-price="750" href="train-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="train-box">
+                        <div class="train-left"><h3>22436 Vande Bharat Express</h3><p>06:00 - 08:00 | 2h 00m | NDLS → BPL</p><span>CC • EC | Pantry Car • Available</span></div>
+                        <div class="train-right"><h2>₹1,665</h2><span>Chair Car</span><a class="book-btn" data-name="22436 Vande Bharat Express • NDLS → BPL" data-price="1665" href="train-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="train-box">
+                        <div class="train-left"><h3>12951 Mumbai Rajdhani Express</h3><p>16:35 - 08:15 | 15h 40m | NDLS → BCT</p><span>AC 1A • AC 2A • AC 3A | Pantry Car • Available</span></div>
+                        <div class="train-right"><h2>₹2,250</h2><span>AC 3A</span><a class="book-btn" data-name="12951 Mumbai Rajdhani Express • NDLS → BCT" data-price="2250" href="train-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="train-box">
+                        <div class="train-left"><h3>12953 August Kranti Rajdhani</h3><p>16:50 - 10:05 | 17h 15m | NZM → BCT</p><span>AC 1A • AC 2A • AC 3A | Pantry Car • Available</span></div>
+                        <div class="train-right"><h2>₹2,190</h2><span>AC 3A</span><a class="book-btn" data-name="12953 August Kranti Rajdhani • NZM → BCT" data-price="2190" href="train-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="train-box">
+                        <div class="train-left"><h3>12423 Dibrugarh Rajdhani Express</h3><p>09:25 - 12:30 | 27h 05m | NDLS → DBRG</p><span>AC 1A • AC 2A • AC 3A | Pantry Car • RAC</span></div>
+                        <div class="train-right"><h2>₹2,890</h2><span>AC 3A</span><a class="book-btn" data-name="12423 Dibrugarh Rajdhani Express • NDLS → DBRG" data-price="2890" href="train-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="train-box">
+                        <div class="train-left"><h3>12802 Purushottam Express</h3><p>22:15 - 07:00 | 32h 45m | NDLS → PURI</p><span>AC 2A • AC 3A • SL | Pantry Car • Available</span></div>
+                        <div class="train-right"><h2>₹1,350</h2><span>Sleeper</span><a class="book-btn" data-name="12802 Purushottam Express • NDLS → PURI" data-price="1350" href="train-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="train-box">
+                        <div class="train-left"><h3>12622 Tamil Nadu Express</h3><p>22:30 - 07:00 | 32h 30m | NDLS → MAS</p><span>AC 2A • AC 3A • SL | Pantry Car • Available</span></div>
+                        <div class="train-right"><h2>₹1,890</h2><span>AC 3A</span><a class="book-btn" data-name="12622 Tamil Nadu Express • NDLS → MAS" data-price="1890" href="train-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="train-box">
+                        <div class="train-left"><h3>12616 Grand Trunk Express</h3><p>19:15 - 06:10 | 34h 55m | NDLS → MAS</p><span>AC 2A • AC 3A • SL | Pantry Car • RAC</span></div>
+                        <div class="train-right"><h2>₹1,750</h2><span>AC 3A</span><a class="book-btn" data-name="12616 Grand Trunk Express • NDLS → MAS" data-price="1750" href="train-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="train-box">
+                        <div class="train-left"><h3>12650 Karnataka Sampark Kranti</h3><p>06:15 - 14:40 | 32h 25m | NDLS → SBC</p><span>AC 2A • AC 3A • SL | Pantry Car • Available</span></div>
+                        <div class="train-right"><h2>₹1,980</h2><span>AC 3A</span><a class="book-btn" data-name="12650 Karnataka Sampark Kranti • NDLS → SBC" data-price="1980" href="train-booking.html">Book Now</a></div>
+                    </div>
+
+                </div>
             </div>
         </div>
-        <div class="results-content" id="trains-results-container" style="max-width: 100%;"></div>
     </main>
 
-    <!-- Modal template -->
-    <div id="booking-modal" class="modal-overlay">
-        <div class="modal-card">
-            <h2>Book Train Ticket</h2>
-            <div id="modal-item-summary"></div>
-            <form id="checkout-form">
-                <div class="form-group"><label>Passenger Name</label><input type="text" id="p-name" required></div>
-                <div class="form-group"><label>Email</label><input type="email" id="p-email" required></div>
-                <div class="modal-pricing-summary"><p>Total Payable: <strong id="modal-final-price">₹0</strong></p></div>
-                <div class="modal-actions">
-                    <button type="button" class="btn btn-outline" id="close-modal-btn">Cancel</button>
-                    <button type="submit" class="btn btn-primary">Book Ticket</button>
-                </div>
-            </form>
-        </div>
-    </div>
+    <footer class="footer"><div class="container"><div class="footer-bottom"><p>&copy; 2025 DreamDestinations. All rights reserved.</p></div></div></footer>
 </body>
 </html>

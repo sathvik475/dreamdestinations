@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cab Booking Details - DreamDestinations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div id="loader" class="loader-overlay" style="display:none;"><div class="loader-spinner"></div></div>
+    <div id="toast-container" class="toast-container"></div>
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo"><span class="logo-icon">✈️</span><span class="logo-text">Dream<span>Destinations</span></span></a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a><a href="flights.html">Flights</a><a href="hotels.html">Hotels</a><a href="trains.html">Trains</a><a href="buses.html">Buses</a><a href="cabs.html" class="active">Cabs</a><a href="holidays.html">Holidays</a><a href="bookings.html">My Bookings</a>
+            </nav>
+            <div class="nav-actions">
+                <div id="user-auth-section"><a href="login.html" class="btn btn-outline btn-sm" id="auth-link">Login / Signup</a></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- CAB BOOKING MODAL - DETAILS + PAYMENT -->
+    <div class="modal-overlay">
+        <div class="modal-card">
+            <h2>Complete Your Cab Booking</h2>
+            <div id="modal-item-summary">
+                <p><strong>Sedan Cab • Honda Amaze</strong><br>Airport → Jubilee Hills | 28 km | 45 mins<br>02 Dec 2026, 08:00 AM | 4 Seater • AC • 3 Bags</p>
+            </div>
+            <form action="bookings.html" method="get">
+                <div class="form-group">
+                    <label>Passenger Full Name</label>
+                    <input type="text" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label>Email Address for E-Ticket</label>
+                    <input type="email" placeholder="john@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="98765 43210" required>
+                </div>
+                <div class="form-group">
+                    <label>Pickup Time</label>
+                    <input type="time" value="08:00" required>
+                </div>
+                <div class="form-group">
+                    <label>Select Cab Type</label>
+                    <select required>
+                        <option value="">Select Cab Type</option>
+                        <option>Mini / Hatchback</option>
+                        <option selected>Sedan</option>
+                        <option>SUV</option>
+                        <option>Luxury</option>
+                        <option>Outstation</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Promo / Coupon Code</label>
+                    <div class="promo-row">
+                        <input type="text" placeholder="e.g. WANDERFLY15">
+                        <a href="cab-booking.html" class="btn btn-outline btn-sm">Apply</a>
+                    </div>
+                    <small style="color:#16a34a;">Try WANDERFLY15 for 15% off</small>
+                </div>
+                <div class="form-group">
+                    <label>Payment Method</label>
+                    <select required>
+                        <option value="">Select Payment</option>
+                        <option>UPI</option>
+                        <option>Card</option>
+                        <option>Net Banking</option>
+                        <option>Pay to Driver</option>
+                    </select>
+                </div>
+                <div class="modal-pricing-summary">
+                    <p>Cab Fare: <span>₹849</span></p>
+                    <p>Discount: <span>- ₹0</span></p>
+                    <p><strong>Total Payable: <span>₹849</span></strong></p>
+                </div>
+                <div class="modal-actions">
+                    <a href="cabs.html" class="btn btn-outline">Cancel</a>
+                    <a href="bookings.html" class="btn btn-primary">Confirm & Pay</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

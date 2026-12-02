@@ -43,8 +43,7 @@
 
             <div class="nav-actions">
                 <div id="user-auth-section">
-                    <a href="login.html" class="btn btn-outline btn-sm" id="auth-link">Login / Signup</a>
-                </div>
+                    <div class="nav-actions"><a href="login.html" class="btn btn-primary btn-sm">Login / Signup</a></div>                </div>
                 <button class="mobile-menu-toggle" id="mobile-menu-btn" aria-label="Toggle Menu">
                     <span></span>
                     <span></span>
@@ -66,24 +65,12 @@
                 <!-- Booking Engine Tabs Card -->
                 <div class="booking-widget animate-slide-up">
                     <div class="booking-tabs">
-                        <button class="tab-btn active" data-tab="flights">
-                            <span class="tab-icon">✈️</span> <a href="index.html" style="text-decoration: none;">Flights</a>
-                        </button>
-                        <button class="tab-btn" data-tab="hotels">
-                            <span class="tab-icon">🏨</span> <a href="home-hotels.html" style="text-decoration: none;">Hotels</a>
-                        </button>
-                        <button class="tab-btn" data-tab="trains">
-                            <span class="tab-icon">🚆</span> <a href="home-trains.html" style="text-decoration: none;">Trains</a>
-                        </button>
-                        <button class="tab-btn" data-tab="buses">
-                            <span class="tab-icon">🚌</span> <a href="home-buses.html" style="text-decoration: none;">Buses</a>
-                        </button>
-                        <button class="tab-btn" data-tab="cabs">
-                            <span class="tab-icon">🚕</span> <a href="home-cabs.html" style="text-decoration: none;">Cabs</a>
-                        </button>
-                        <button class="tab-btn" data-tab="holidays">
-                            <span class="tab-icon">🌴</span> <a href="home-holidays.html" style="text-decoration: none;">Holidays</a>
-                        </button>
+                        <a href="index.html" class="tab-btn active"><span class="tab-icon">✈️</span> Flights</a>
+                        <a href="home-hotels.html" class="tab-btn"><span class="tab-icon">🏨</span> Hotels</a>
+                        <a href="home-trains.html" class="tab-btn"><span class="tab-icon">🚆</span> Trains</a>
+                        <a href="home-buses.html" class="tab-btn"><span class="tab-icon">🚌</span> Buses</a>
+                        <a href="home-cabs.html" class="tab-btn"><span class="tab-icon">🚕</span> Cabs</a>
+                        <a href="home-holidays.html" class="tab-btn"><span class="tab-icon">🌴</span> Holidays</a>
                     </div>
 
                     <!-- Flight Search Form -->
@@ -308,7 +295,7 @@
                     <p>Most booked locations by fellow wanderers this season</p>
                 </div>
                 <div class="destinations-grid">
-                    <div class="destination-card" onclick="location.href='hotels.html?city=Goa'">
+                    <div class="destination-card">
                         <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=600&q=80')"></div>
                         <div class="dest-info">
                             <h3>Goa</h3>
@@ -316,7 +303,7 @@
                             <span class="dest-price">Hotels from ₹2,499/night</span>
                         </div>
                     </div>
-                    <div class="destination-card" onclick="location.href='hotels.html?city=Manali'">
+                    <div class="destination-card">
                         <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=600&q=80')"></div>
                         <div class="dest-info">
                             <h3>Manali</h3>
@@ -324,7 +311,7 @@
                             <span class="dest-price">Hotels from ₹1,899/night</span>
                         </div>
                     </div>
-                    <div class="destination-card" onclick="location.href='holidays.html?dest=maldives'">
+                    <div class="destination-card">
                         <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=600&q=80')"></div>
                         <div class="dest-info">
                             <h3>Maldives</h3>
@@ -332,7 +319,7 @@
                             <span class="dest-price">Packages from ₹49,999</span>
                         </div>
                     </div>
-                    <div class="destination-card" onclick="location.href='hotels.html?city=Dubai'">
+                    <div class="destination-card">
                         <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=600&q=80')"></div>
                         <div class="dest-info">
                             <h3>Dubai</h3>
@@ -482,7 +469,7 @@
         </div>
         <div class="footer-bottom">
             <div class="container">
-                <p>&copy; 2026 Built by ......... Developed as a Frontend Portfolio Project.</p>
+                <p>&copy; 2025 DreamDestinations. All rights reserved.</p>
             </div>
         </div>
     </footer>

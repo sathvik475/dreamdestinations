@@ -21,41 +21,127 @@
                 <a href="index.html">Home</a><a href="flights.html">Flights</a><a href="hotels.html">Hotels</a><a href="trains.html">Trains</a><a href="buses.html">Buses</a><a href="cabs.html" class="active">Cabs</a><a href="holidays.html">Holidays</a><a href="bookings.html">My Bookings</a>
             </nav>
             <div class="nav-actions">
-                <div id="user-auth-section"><a href="login.html" class="btn btn-outline btn-sm" id="auth-link">Login / Signup</a></div>
+                <div class="nav-actions"><a href="login.html" class="btn btn-primary btn-sm">Login / Signup</a></div>
             </div>
         </div>
     </header>
 
-    <main class="page-container container">
-        <div class="page-header-banner">
-            <h1>Outstation & Airport Cab Rentals</h1>
-            <p>Hatchbacks, Sedans, and SUVs with verified professional drivers.</p>
-        </div>
-        <div class="search-modifier-card">
-            <div class="inline-search-grid">
-                <div><label>Pickup</label><input type="text" id="cab-pickup" value="IGI Airport, Delhi"></div>
-                <div><label>Drop</label><input type="text" id="cab-drop" value="Agra City"></div>
-                <div><label>Date & Time</label><input type="date" id="cab-date"></div>
-                <div><button class="btn btn-primary" id="modify-cab-search" style="margin-top: 22px;">Search Cabs</button></div>
+    <main class="page-container">
+        <div class="container">
+            <div class="page-header-banner">
+                <h1>Cab Booking</h1>
+                <p>Book Mini, Sedan, SUV cabs instantly at best price.</p>
+            </div>
+
+            <div class="search-modifier-card">
+                <form action="cabs.html" method="get" class="inline-search-grid">
+                    <div><label>PICKUP LOCATION</label><input type="text" value="Rajiv Gandhi Airport, Hyderabad" required></div>
+                    <div><label>DROP LOCATION</label><input type="text" value="Jubilee Hills, Hyderabad" required></div>
+                    <div><label>PICKUP DATE</label><input type="date" value="2026-12-02" required></div>
+                    <div><a type="submit" class="btn btn-primary" href="cabs.html">Search Cabs</a></div>
+                </form>
+            </div>
+
+            <div class="cabs-layout">
+                <div class="cabs-filter">
+                    <h3>Filter Cabs</h3>
+                    <h4>Cab Type</h4>
+                    <label><input type="checkbox" checked> Mini / Hatchback</label><br>
+                    <label><input type="checkbox" checked> Sedan</label><br>
+                    <label><input type="checkbox" checked> SUV</label><br>
+                    <label><input type="checkbox" checked> Luxury</label><br><br>
+                    <h4>Features</h4>
+                    <label><input type="checkbox" checked> AC</label><br>
+                    <label><input type="checkbox"> 4 Seater</label><br>
+                    <label><input type="checkbox"> 6 Seater</label><br>
+                    <label><input type="checkbox"> Airport Pickup</label><br><br>
+                    <h4>Sort By Price</h4>
+                    <label><input type="radio" name="sort" checked> Price: Low to High</label><br>
+                    <label><input type="radio" name="sort"> Price: High to Low</label><br>
+                </div>
+
+                <div class="cabs-list">
+
+                    <div class="cab-box">
+                        <div class="cab-left"><h3>Mini Cab • Swift Dzire</h3><p>28 km | 45 mins | Airport → Jubilee Hills</p><span>AC • 4 Seater • 2 Bags • Available Now</span></div>
+                        <div class="cab-right"><h2>₹649</h2><span>Mini</span><a class="book-btn" data-name="Mini Cab • Swift Dzire • Airport → Jubilee Hills" data-price="649" href="cab-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="cab-box">
+                        <div class="cab-left"><h3>Sedan Cab • Honda Amaze</h3><p>28 km | 45 mins | Airport → Jubilee Hills</p><span>AC • 4 Seater • 3 Bags • Available Now</span></div>
+                        <div class="cab-right"><h2>₹849</h2><span>Sedan</span><a class="book-btn" data-name="Sedan Cab • Honda Amaze • Airport → Jubilee Hills" data-price="849" href="cab-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="cab-box">
+                        <div class="cab-left"><h3>SUV Cab • Toyota Innova</h3><p>28 km | 45 mins | Airport → Jubilee Hills</p><span>AC • 6 Seater • 4 Bags • Available Now</span></div>
+                        <div class="cab-right"><h2>₹1,199</h2><span>SUV</span><a class="book-btn" data-name="SUV Cab • Toyota Innova • Airport → Jubilee Hills" data-price="1199" href="cab-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="cab-box">
+                        <div class="cab-left"><h3>Luxury Cab • BMW 3 Series</h3><p>28 km | 45 mins | Airport → Jubilee Hills</p><span>AC • 4 Seater • Premium • Available Now</span></div>
+                        <div class="cab-right"><h2>₹2,499</h2><span>Luxury</span><a class="book-btn" data-name="Luxury Cab • BMW 3 Series • Airport → Jubilee Hills" data-price="2499" href="cab-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="cab-box">
+                        <div class="cab-left"><h3>Mini Cab • Wagon R</h3><p>12 km | 25 mins | Banjara Hills → Secunderabad</p><span>AC • 4 Seater • 2 Bags • Available Now</span></div>
+                        <div class="cab-right"><h2>₹299</h2><span>Mini</span><a class="book-btn" data-name="Mini Cab • Wagon R • Banjara Hills → Secunderabad" data-price="299" href="cab-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="cab-box">
+                        <div class="cab-left"><h3>Sedan Cab • Maruti Dzire</h3><p>12 km | 25 mins | Banjara Hills → Secunderabad</p><span>AC • 4 Seater • 3 Bags • Available Now</span></div>
+                        <div class="cab-right"><h2>₹399</h2><span>Sedan</span><a class="book-btn" data-name="Sedan Cab • Maruti Dzire • Banjara Hills → Secunderabad" data-price="399" href="cab-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="cab-box">
+                        <div class="cab-left"><h3>SUV Cab • Ertiga</h3><p>12 km | 25 mins | Banjara Hills → Secunderabad</p><span>AC • 6 Seater • 4 Bags • Available Now</span></div>
+                        <div class="cab-right"><h2>₹549</h2><span>SUV</span><a class="book-btn" data-name="SUV Cab • Ertiga • Banjara Hills → Secunderabad" data-price="549" href="cab-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="cab-box">
+                        <div class="cab-left"><h3>Mini Cab • Hyundai i10</h3><p>18 km | 35 mins | Kukatpally → Gachibowli</p><span>AC • 4 Seater • 2 Bags • Available Now</span></div>
+                        <div class="cab-right"><h2>₹379</h2><span>Mini</span><a class="book-btn" data-name="Mini Cab • Hyundai i10 • Kukatpally → Gachibowli" data-price="379" href="cab-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="cab-box">
+                        <div class="cab-left"><h3>Sedan Cab • Etios</h3><p>18 km | 35 mins | Kukatpally → Gachibowli</p><span>AC • 4 Seater • 3 Bags • Available Now</span></div>
+                        <div class="cab-right"><h2>₹479</h2><span>Sedan</span><a class="book-btn" data-name="Sedan Cab • Etios • Kukatpally → Gachibowli" data-price="479" href="cab-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="cab-box">
+                        <div class="cab-left"><h3>SUV Cab • Innova Crysta</h3><p>35 km | 55 mins | Airport → Kondapur</p><span>AC • 6 Seater • 4 Bags • Available Now</span></div>
+                        <div class="cab-right"><h2>₹1,299</h2><span>SUV</span><a class="book-btn" data-name="SUV Cab • Innova Crysta • Airport → Kondapur" data-price="1299" href="cab-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="cab-box">
+                        <div class="cab-left"><h3>Mini Cab • Alto</h3><p>8 km | 18 mins | Madhapur → HiTec City</p><span>AC • 4 Seater • 1 Bag • Available Now</span></div>
+                        <div class="cab-right"><h2>₹199</h2><span>Mini</span><a class="book-btn" data-name="Mini Cab • Alto • Madhapur → HiTec City" data-price="199" href="cab-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="cab-box">
+                        <div class="cab-left"><h3>Sedan Cab • Hyundai Verna</h3><p>22 km | 40 mins | Secunderabad → Airport</p><span>AC • 4 Seater • 3 Bags • Available Now</span></div>
+                        <div class="cab-right"><h2>₹699</h2><span>Sedan</span><a class="book-btn" data-name="Sedan Cab • Hyundai Verna • Secunderabad → Airport" data-price="699" href="cab-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="cab-box">
+                        <div class="cab-left"><h3>SUV Cab • XUV 700</h3><p>22 km | 40 mins | Secunderabad → Airport</p><span>AC • 6 Seater • 4 Bags • Available Now</span></div>
+                        <div class="cab-right"><h2>₹949</h2><span>SUV</span><a class="book-btn" data-name="SUV Cab • XUV 700 • Secunderabad → Airport" data-price="949" href="cab-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="cab-box">
+                        <div class="cab-left"><h3>Luxury Cab • Audi A4</h3><p>15 km | 30 mins | Jubilee Hills → Banjara Hills</p><span>AC • 4 Seater • Premium • Available Now</span></div>
+                        <div class="cab-right"><h2>₹1,899</h2><span>Luxury</span><a class="book-btn" data-name="Luxury Cab • Audi A4 • Jubilee Hills → Banjara Hills" data-price="1899" href="cab-booking.html">Book Now</a></div>
+                    </div>
+
+                    <div class="cab-box">
+                        <div class="cab-left"><h3>Outstation Cab • Sedan • Hyderabad → Warangal</h3><p>150 km | 3h 00m | One Way</p><span>AC • 4 Seater • Driver • Toll Included</span></div>
+                        <div class="cab-right"><h2>₹2,999</h2><span>Outstation</span><a class="book-btn" data-name="Outstation Cab • Sedan • Hyderabad → Warangal" data-price="2999" href="cab-booking.html">Book Now</a></div>
+                    </div>
+
+                </div>
             </div>
         </div>
-        <div class="results-content" id="cabs-results-container" style="max-width: 100%;"></div>
     </main>
 
-    <!-- Modal template -->
-    <div id="booking-modal" class="modal-overlay">
-        <div class="modal-card">
-            <h2>Book Cab Rental</h2>
-            <div id="modal-item-summary"></div>
-            <form id="checkout-form">
-                <div class="form-group"><label>Your Name</label><input type="text" id="p-name" required></div>
-                <div class="form-group"><label>Email</label><input type="email" id="p-email" required></div>
-                <div class="modal-pricing-summary"><p>Total Payable: <strong id="modal-final-price">₹0</strong></p></div>
-                <div class="modal-actions">
-                    <button type="button" class="btn btn-outline" id="close-modal-btn">Cancel</button>
-                    <button type="submit" class="btn btn-primary">Book Cab</button>
-                </div>
-            </form>
-        </div>
-    </div>
+    <footer class="footer"><div class="container"><div class="footer-bottom"><p>&copy; 2025 DreamDestinations. All rights reserved.</p></div></div></footer>
+</body>
 </html>
